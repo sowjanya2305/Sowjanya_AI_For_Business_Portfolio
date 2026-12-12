@@ -3,7 +3,6 @@ Applied AI for Business Learning Portfolio - Hands-on Projects <br>
 Sowjanya <br>
 Reflection Section <br>
 I learned skills in Python programming, problem-solving, statistical analysis, feature engineering, classification, regression, model evaluation, working with libraries like Pandas, NumPy, Scikit-learn, and TensorFlow, and interpreting machine learning results.Also,these projects helped me gain hands-on experience, strengthen my problem-solving abilities, understand how to approach real-world datasets.
-
 I used Generative AI as a learning and support tool throughout these projects to understand complex concepts, troubleshoot Python code, explore different machine learning approaches, and interpret results. It helped me improve my code, identify errors, generate ideas, and better understand how to apply AI and machine learning techniques to real-world problems.
 
 Projects Completed in this course: <br>
